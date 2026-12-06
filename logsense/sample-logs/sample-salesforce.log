@@ -1,0 +1,10 @@
+12:00:00.000 (100000)|EXECUTION_STARTED
+12:00:00.001 (110000)|CODE_UNIT_STARTED|[EXTERNAL]|01p000000000001|ExampleTrigger on Account trigger event BeforeInsert
+12:00:00.010 (200000)|SOQL_EXECUTE_BEGIN|[12]|Aggregations:0|SELECT Id, Name FROM Account
+12:00:00.020 (350000)|SOQL_EXECUTE_END|[12]|Rows:2
+12:00:00.030 (400000)|DML_BEGIN|[18]|Op:Insert|Type:Contact|Rows:1
+12:00:00.040 (500000)|DML_END|[18]
+12:00:00.050 (600000)|EXCEPTION_THROWN|[22]|System.NullPointerException: Attempt to de-reference a null object
+12:00:00.060 (700000)|FATAL_ERROR|System.NullPointerException: Attempt to de-reference a null object
+Maximum CPU time: 4500 out of 10000
+Maximum heap size: 3500000 out of 6000000
