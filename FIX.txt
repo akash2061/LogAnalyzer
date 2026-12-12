@@ -1,0 +1,37 @@
+Hi Akash, Here is the feedback on the problem statement and document, Here is the feedback, Please review and re submit the document by Tomorrow 12 PM
+1. Connect each problem to its solution
+You have 10 problems listed, but it isn't clear which module solves which one.
+Add a small table with three columns: problem, module, expected result.
+Example: "Can't play privately with friends" → private rooms and room codes → friends can start a game using a code.
+2. Combine the problems that repeat
+Problems 1 and 5 are both about finding the right opponent.
+Problems 2 and 4 are both about not having a board or a way to play remotely.
+Problems 6 and 8 are both about reviewing past games.
+Combine each pair. Fewer, clearer problems read better than ten that overlap.
+3. Make each problem specific
+Instead of "Difficulty finding opponents", write something like: "A player waits too long for a match, or is paired with someone of a very different skill level."
+A specific problem tells the reader exactly what rule you will build, for example matching players by rating range.
+4. Add problems for the features that have no reason behind them
+You have an Administrator role, moderation, reconnection and ratings, but no problem in your list explains why they are needed.
+Add problems such as abusive chat or reported players, players leaving a game halfway, and unfair ratings.
+5. Say who the users are
+Describe your players: beginners, casual players, friends, club members.
+Explain what "suitable skill level" means, so the matching rule has a clear definition.
+6. Write goals that can be checked
+"A fully functional platform" is hard to check.
+Write goals you can demonstrate, such as: two players finish a rated game in real time, ratings update correctly afterward, and a tournament ends with correct standings.
+7. Keep the problem separate from the solution
+The paragraph "The proposed application solves these problems..." and the tech stack should move to a separate objectives or solution section.
+The problem section should only describe the problem.
+8. Clear up the vague words
+"Offline matches": explain what this means, or remove it.
+"Guest gameplay, where enabled": list what a guest can and cannot do.
+"Authorized player" creating tournaments: say who this is, or remove it.
+"Share match results": say what sharing means here.
+9. Add what is in and out of scope
+Move your "non-goals" up into the problem statement.
+Split the work into three levels: core (must build), standard, and stretch (only if time allows). This shows what to build first.
+Next steps
+Make these changes and resubmit.
+If anything is unclear, ask me and I'll explain it with an example.
+ 
